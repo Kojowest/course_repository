@@ -1,0 +1,26 @@
+# age = 21
+
+# print(age)
+
+# age = 22
+# print(age  )
+
+# name = "Kelvin"
+
+# print(name)
+
+# is_student = True
+# print(is_student)
+
+
+count = 10
+price = 19.99
+message  =  "Hello"
+is_open = False
+value = None
+
+print(count, type(count) )
+print(price, type(price) )
+print(message, type(message) )
+print(is_open, type(is_open) )
+print(value, type(value) )
